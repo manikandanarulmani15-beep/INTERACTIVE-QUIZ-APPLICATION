@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Quiz Application</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- LOGIN PAGE -->
+    <div id="loginPage" class="container">
+        <h2>User Login</h2>
+        <input type="text" id="username" placeholder="Enter your name">
+        <button onclick="startQuiz()" class="next_button">Start Quiz</button>
+    </div>
+
+    <!-- QUIZ PAGE -->
+    <div id="quizPage" class="container" style="display:none;">
+        <div class="title">Quiz About Web Development</div>
+        <div id="question" class="question"></div>
+
+        <label class="option"><input type="radio" name="option"><span id="option1"></span></label>
+        <label class="option"><input type="radio" name="option"><span id="option2"></span></label>
+        <label class="option"><input type="radio" name="option"><span id="option3"></span></label>
+        <label class="option"><input type="radio" name="option"><span id="option4"></span></label>
+
+        <button onclick="loadNextQuestion()" class="next_button">Next</button>
+    </div>
+
+    <!-- RESULT PAGE -->
+    <div id="result" class="container" style="display:none;"></div>
+
+    <!-- JS FILES -->
+    <script src="js/question.js"></script>
+    <script src="js/quiz.js"></script>
+
+</body>
+
+</html>
